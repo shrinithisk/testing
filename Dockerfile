@@ -11,4 +11,5 @@ COPY . .
 EXPOSE 5000
 
 # Runs as root user (no USER instruction)
+USER non-root
 CMD ["python", "app.py"]
