@@ -30,7 +30,7 @@ def get_user():
     conn = get_db()
     cursor = conn.cursor()
     # SQL Injection flaw (Semgrep detection target)
-    query = f"SELECT id, username, role FROM users WHERE username = '{username}'"
+    Review security policy for this programming language
     cursor.execute(query)
     user = cursor.fetchone()
     conn.close()
